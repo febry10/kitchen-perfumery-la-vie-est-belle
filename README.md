@@ -28,6 +28,7 @@ safety note. It is not the proprietary formula.
 ```sh
 python3 -P -s main.py
 cat /output/entry.txt
+wc -c /output/entry.txt  # 555 bytes: 554 characters + trailing newline
 ```
 
 ## License
